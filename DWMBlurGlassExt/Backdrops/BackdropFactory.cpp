@@ -165,6 +165,14 @@ namespace MDWMBlurGlassExt
 
 		auto winrtColor{ MakeWinrtColor(color) };
 		auto glassOpacity{ policy ? static_cast<float>(policy->nColor >> 24 & 0xFF) / 255.f : 1.f };
+		// flatBackdrop: no blur/material, just the tint color (keeps button glow etc. working)
+		if (g_configData.flatBackdrop)
+		{
+			brush = compositor.CreateColorBrush(winrtColor);
+			if (!policy)
+				map.insert_or_assign(color, brush);
+			return brush;
+		}
 		switch (g_type)
 		{
 		case effectType::Blur:

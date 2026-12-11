@@ -35,6 +35,7 @@
 	<reflectiontip>(שיטת טשטוש מדור קודם, עבור Windows 10 בלבד)</reflectiontip>
 	<oldBtnSize>שחזור גודל כפתורי כותרת בסגנון Windows 7</oldBtnSize>
 	<titlebtnGlow>הפעלת זוהר לכפתורי כותרת בסגנון Windows 7</titlebtnGlow>
+	<flatBackdrop>Disable blur (flat title bar color only)</flatBackdrop>
 	<cmodelight>צבעי מצב בהיר</cmodelight>
 	<cmodedark>צבעי מצב כהה</cmodedark>
 	<blendcolor>צבע מיזוג פס כותרת (פעיל):</blendcolor>

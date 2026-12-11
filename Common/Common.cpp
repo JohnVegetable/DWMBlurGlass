@@ -110,6 +110,7 @@ namespace MDWMBlurGlass
 		cfgData.scaleOptimizer = GetConfigBool(L"scaleOptimizer");
 		cfgData.disableOnBattery = GetConfigBool(L"disableOnBattery", true);
 		cfgData.titlebtnGlow = GetConfigBool(L"titlebtnGlow");
+		cfgData.flatBackdrop = GetConfigBool(L"flatBackdrop");
 		cfgData.disableFramerateLimit = GetConfigBool(L"disableFramerateLimit");
 
 		GetCfgValueInternal(L"extendRound",
@@ -269,6 +270,7 @@ namespace MDWMBlurGlass
 				{ L"occlusionCulling", make_wstring(cfg.scaleOptimizer) },
 				{ L"disableOnBattery", make_wstring(cfg.disableOnBattery) },
 				{ L"titlebtnGlow", make_wstring(cfg.titlebtnGlow) },
+				{ L"flatBackdrop", make_wstring(cfg.flatBackdrop) },
 				{ L"disableFramerateLimit", make_wstring(cfg.disableFramerateLimit) }
 				}); const auto & [key, value] : regkeyList)
 		{

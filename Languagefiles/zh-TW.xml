@@ -35,6 +35,7 @@
 	<reflectiontip>(OldBlur 僅在 Windows 10 上有效)</reflectiontip>
 	<oldBtnSize>舊版標題列按鈕高度 (Windows 7 樣式)</oldBtnSize>
 	<titlebtnGlow>標題列按鈕發光效果 (Windows 7 樣式)</titlebtnGlow>
+	<flatBackdrop>Disable blur (flat title bar color only)</flatBackdrop>
 	<cmodelight>淺色模式色彩</cmodelight>
 	<cmodedark>深色模式色彩</cmodedark>
 	<blendcolor>使用中視窗標題列混合色彩</blendcolor>

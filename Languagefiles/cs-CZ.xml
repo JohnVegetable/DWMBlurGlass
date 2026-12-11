@@ -34,6 +34,7 @@
   <reflectiontip>(Zastaralá metoda rozmazání pouze pro Windows 10)</reflectiontip>
   <oldBtnSize>Obnovit velikost tlačítek titulního pruhu ve stylu Windows 7</oldBtnSize>
   <titlebtnGlow>Povolit záři tlačítek titulního pruhu ve stylu Windows 7</titlebtnGlow>
+  <flatBackdrop>Disable blur (flat title bar color only)</flatBackdrop>
   <cmodelight>Barvy světlého režimu</cmodelight>
   <cmodedark>Barvy tmavého režimu</cmodedark>
   <blendcolor>Barva prolínání titulního pruhu (aktivní):</blendcolor>

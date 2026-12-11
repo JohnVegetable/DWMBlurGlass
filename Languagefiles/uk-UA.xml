@@ -35,6 +35,7 @@
 	<reflectiontip>(Застарілий спосіб розмиття тільки для Windows 10)</reflectiontip>
 	<oldBtnSize>Відновити розмір кнопок як у Windows 7</oldBtnSize>
 	<titlebtnGlow>Увімкнути світіння кнопок вікна як у Windows 7</titlebtnGlow>
+	<flatBackdrop>Disable blur (flat title bar color only)</flatBackdrop>
 	<cmodelight>Кольори світлого режиму</cmodelight>
 	<cmodedark>Кольори темного режиму</cmodedark>
 	<blendcolor>Колір змішування заголовку (активний):</blendcolor>

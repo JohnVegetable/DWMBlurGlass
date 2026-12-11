@@ -35,6 +35,7 @@
 	<reflectiontip>(OldBlur sólo para Win 10)</reflectiontip>
 	<oldBtnSize>Restaurar tamaño de botones de barra de título (estilo de Win 7)</oldBtnSize>
 	<titlebtnGlow>Habilitar brillo de botones de barra de título (estilo de Win 7)</titlebtnGlow>
+	<flatBackdrop>Disable blur (flat title bar color only)</flatBackdrop>
 	<cmodelight>Colores de modo claro</cmodelight>
 	<cmodedark>Colores de modo oscuro</cmodedark>
 	<blendcolor>Color fusión de barra de título (activa):</blendcolor>

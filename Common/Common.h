@@ -56,6 +56,7 @@ namespace MDWMBlurGlass
 
 		bool scaleOptimizer = false;
 		bool titlebtnGlow = false;
+		bool flatBackdrop = false;
 
 		bool disableFramerateLimit = false;
 

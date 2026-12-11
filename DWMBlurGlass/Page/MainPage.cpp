@@ -58,6 +58,7 @@ namespace MDWMBlurGlass
         		<UICheckBox pos="0,11" text="#reflection" name="reflection" />
         		<UICheckBox pos="0,11" text="#oldBtnSize" name="oldBtnHeight" />
                 <UICheckBox pos="0,11" text="#titlebtnGlow" name="titlebtnGlow" />
+                <UICheckBox pos="0,11" text="#flatBackdrop" name="flatBackdrop" />
                 <UIControl frame="0,10,100,100" autoSize="true">
                     <UICheckBox frame="0,1,60,20" text="#blurvalue" name="customAmount" />
                     <UISlider frame="10,0,200,18" name="blurslider" maxValue="50" />
@@ -451,6 +452,11 @@ namespace MDWMBlurGlass
                     m_cfgData.oldBtnHeight = static_cast<UICheckBox*>(control)->GetSel();
                     SetButtonEnable(true);
                 }
+                else if (_MNAME(L"flatBackdrop"))
+                {
+                    m_cfgData.flatBackdrop = static_cast<UICheckBox*>(control)->GetSel();
+                    SetButtonEnable(true);
+                }
                 else if (_MNAME(L"titlebtnGlow"))
                 {
                     m_cfgData.titlebtnGlow = static_cast<UICheckBox*>(control)->GetSel();
@@ -768,6 +774,7 @@ namespace MDWMBlurGlass
         m_page->Child<UICheckBox>(L"reflection")->SetSel(m_cfgData.reflection);
         m_page->Child<UICheckBox>(L"oldBtnHeight")->SetSel(m_cfgData.oldBtnHeight);
         m_page->Child<UICheckBox>(L"titlebtnGlow")->SetSel(m_cfgData.titlebtnGlow);
+        m_page->Child<UICheckBox>(L"flatBackdrop")->SetSel(m_cfgData.flatBackdrop);
 
         m_page->Child<UICheckBox>(L"customAmount")->SetSel(m_cfgData.customAmount, false);
         m_page->Child<UICheckBox>(L"crossFade")->SetSel(m_cfgData.crossFade, false);

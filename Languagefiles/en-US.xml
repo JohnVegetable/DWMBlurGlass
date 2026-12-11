@@ -35,6 +35,7 @@
 	<reflectiontip>(Legacy blur method for Windows 10 only)</reflectiontip>
 	<oldBtnSize>Restore Win7 style titlebar button size</oldBtnSize>
 	<titlebtnGlow>Enable Win7 style titlebar button glow</titlebtnGlow>
+	<flatBackdrop>Disable blur (flat title bar color only)</flatBackdrop>
 	<cmodelight>Light Mode colors</cmodelight>
 	<cmodedark>Dark Mode colors</cmodedark>
 	<blendcolor>Titlebar blend color (active):</blendcolor>

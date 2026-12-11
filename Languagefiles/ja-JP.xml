@@ -35,6 +35,7 @@
   <reflectiontip>(従来の方式で Windows 10 のみ)</reflectiontip>
   <oldBtnSize>Win7 スタイルのタイトルバーボタンのサイズを復元する</oldBtnSize>
   <titlebtnGlow>Win7 スタイルのタイトルバーボタンのグローを有効化する</titlebtnGlow>
+  <flatBackdrop>Disable blur (flat title bar color only)</flatBackdrop>
   <cmodelight>ライトモードの色</cmodelight>
   <cmodedark>ダークモードの色</cmodedark>
   <blendcolor>タイトルバーのブレンドカラー (アクティブ):</blendcolor>
