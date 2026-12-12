@@ -168,7 +168,7 @@ namespace MDWMBlurGlassExt
 		// flatBackdrop: no blur/material, just the tint color (keeps button glow etc. working)
 		if (g_configData.flatBackdrop)
 		{
-			brush = compositor.CreateColorBrush(winrtColor);
+			brush = compositor.CreateColorBrush({});
 			if (!policy)
 				map.insert_or_assign(color, brush);
 			return brush;
